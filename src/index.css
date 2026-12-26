@@ -1,0 +1,61 @@
+@import 'tailwindcss';
+@import '@fontsource/ibm-plex-sans/latin-400.css';
+@import '@fontsource/ibm-plex-sans/latin-600.css';
+@import '@fontsource/ibm-plex-mono/latin-400.css';
+
+@theme inline {
+  --font-sans: 'IBM Plex Sans', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-selected: var(--selected);
+  --color-pending: var(--pending);
+  --color-delivered: var(--delivered);
+  --color-failed: var(--failed);
+}
+
+:root {
+  color-scheme: light dark;
+  --page: #eef1f5;
+  --surface: #ffffff;
+  --ink: #17212b;
+  --muted: #56636f;
+  --line: #d5dce3;
+  --accent: #1f4fd8;
+  --on-accent: #ffffff;
+  --selected: #e8eefc;
+  --pending: #8f5a00;
+  --delivered: #17734a;
+  --failed: #b8322a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #10161c;
+    --surface: #19212a;
+    --ink: #e8edf2;
+    --muted: #a0adb9;
+    --line: #303b46;
+    --accent: #8fb0ff;
+    --on-accent: #10161c;
+    --selected: #22304a;
+    --pending: #f0b75a;
+    --delivered: #62cc98;
+    --failed: #ff938b;
+  }
+}
+
+body {
+  background: var(--page);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
